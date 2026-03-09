@@ -1,0 +1,1 @@
+# Este arquivo vazio indica ao Python que a pasta "calculadora" é um pacote (module). - Standard Python Project Structure
